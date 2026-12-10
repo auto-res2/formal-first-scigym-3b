@@ -405,27 +405,12 @@
       },
       "result": {
         "status": "verified",
-        "verdict": "真",
-        "axioms": [
-          "R001_axiom",
-          "R003_axiom",
-          "R004_axiom",
-          "R050_axiom",
-          "R051_axiom",
-          "R052_axiom",
-          "R053_axiom",
-          "R054_axiom",
-          "R055_axiom",
-          "R056_axiom",
-          "R057_axiom",
-          "R058_axiom",
-          "R059_axiom",
-          "R073_axiom"
-        ]
+        "verdict": "偽",
+        "axioms": []
       },
       "sentence_check": {
-        "verdict": "same",
-        "reason": ""
+        "verdict": "different",
+        "reason": "「コンテキスト長に達したために生成を打ち切る」という原因・条件は命題になく、命題が示すのは打ち切りフラグがすべて偽で、キャッシュ済みトークン数がすべて 0 であることだけです。"
       },
       "sentence_condition": {
         "writtenNumbers": [],
@@ -455,7 +440,7 @@
           "verifiedCommit"
         ],
         "sentenceCount": 1,
-        "fidelity": "same"
+        "fidelity": "different"
       }
     },
     {
@@ -569,21 +554,29 @@
       },
       "result": {
         "status": "verified",
-        "verdict": "偽",
-        "axioms": [],
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R086_axiom",
+          "R087_axiom",
+          "R089_axiom",
+          "R090_axiom",
+          "R109_axiom"
+        ],
         "reliesOnLlmJudgement": [
           "R097"
         ]
       },
       "sentence_check": {
-        "verdict": "different",
-        "reason": "The sentence adds that no calls failed, but the proposition never constrains `llmExchangeCheck.failedCount`."
+        "verdict": "same",
+        "reason": ""
       },
       "sentence_condition": {
         "writtenNumbers": [],
         "propositionNumbers": [],
         "embeddedValues": [
-          "llmExchangeCheck",
           "llmExchangeCheck"
         ],
         "targetValues": [
@@ -610,7 +603,7 @@
           "verifiedCommit"
         ],
         "sentenceCount": 1,
-        "fidelity": "different"
+        "fidelity": "same"
       }
     },
     {
@@ -2021,21 +2014,29 @@
       },
       "result": {
         "status": "verified",
-        "verdict": "偽",
-        "axioms": [],
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R142_axiom",
+          "R143_axiom",
+          "R144_axiom",
+          "R155_axiom"
+        ],
         "reliesOnLlmJudgement": [
           "R151"
         ]
       },
       "sentence_check": {
-        "verdict": "different",
-        "reason": "The sentence adds that the counted execution was a production run, which the proposition does not state."
+        "verdict": "same",
+        "reason": ""
       },
       "sentence_condition": {
         "writtenNumbers": [],
         "propositionNumbers": [],
         "embeddedValues": [
-          "C12",
+          "experimentRunCount",
           "C12"
         ],
         "targetValues": [
@@ -2060,7 +2061,7 @@
           "verifiedCommit"
         ],
         "sentenceCount": 1,
-        "fidelity": "different"
+        "fidelity": "same"
       }
     },
     {
@@ -2379,12 +2380,12 @@
     "instructionSha256": "22b044c03c4cad4b438212278e66c8e292f26c1c96f072f2e0bfa0aff1b19248",
     "responses": [
       "{\"T02\":{\"verdict\":\"same\",\"reason\":\"\"},\"T03\":{\"verdict\":\"same\",\"reason\":\"\"},\"T04\":{\"verdict\":\"same\",\"reason\":\"\"},\"T05\":{\"verdict\":\"same\",\"reason\":\"\"},\"T06\":{\"verdict\":\"same\",\"reason\":\"\"}}",
-      "{\"T07\":{\"verdict\":\"same\",\"reason\":\"\"},\"T08\":{\"verdict\":\"same\",\"reason\":\"\"},\"T09\":{\"verdict\":\"different\",\"reason\":\"The sentence adds that no calls failed, but the proposition never constrains `llmExchangeCheck.failedCount`.\"}}",
+      "{\"T07\":{\"verdict\":\"different\",\"reason\":\"「コンテキスト長に達したために生成を打ち切る」という原因・条件は命題になく、命題が示すのは打ち切りフラグがすべて偽で、キャッシュ済みトークン数がすべて 0 であることだけです。\"},\"T08\":{\"verdict\":\"same\",\"reason\":\"\"},\"T09\":{\"verdict\":\"same\",\"reason\":\"\"}}",
       "{\"T10\":{\"verdict\":\"same\",\"reason\":\"\"},\"T11\":{\"verdict\":\"same\",\"reason\":\"\"},\"T12\":{\"verdict\":\"same\",\"reason\":\"\"},\"T13\":{\"verdict\":\"same\",\"reason\":\"\"}}",
       "{\"T14\":{\"verdict\":\"same\",\"reason\":\"\"},\"T15\":{\"verdict\":\"same\",\"reason\":\"\"},\"T16\":{\"verdict\":\"same\",\"reason\":\"\"}}",
       "{\"T17\":{\"verdict\":\"same\",\"reason\":\"\"}}",
       "{\"TC02\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC03\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC04\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC05\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC06\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC07\":{\"verdict\":\"same\",\"reason\":\"\"}}",
-      "{\"TC08\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC09\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC10\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC11\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC12\":{\"verdict\":\"different\",\"reason\":\"The sentence adds that the counted execution was a production run, which the proposition does not state.\"}}",
+      "{\"TC08\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC09\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC10\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC11\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC12\":{\"verdict\":\"same\",\"reason\":\"\"}}",
       "{\"TC13\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC14\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC15\":{\"verdict\":\"same\",\"reason\":\"\"},\"TC01\":{\"verdict\":\"same\",\"reason\":\"\"}}"
     ]
   }
