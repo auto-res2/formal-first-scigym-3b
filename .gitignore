@@ -1,0 +1,14 @@
+formal/lean/.lake/
+# 検証の workflow が、formal/claims.json と formal/target_claims.json から書く
+formal/lean/Spec.lean
+formal/lean/Values.lean
+formal/lean/Theorems.lean
+formal/lean/Targets.lean
+formal/lean/TargetCandidates.lean
+formal/lean/Candidates.lean
+# 論文のビルドでできるもの（PDF は、workflow の出力を置く）
+paper/target/*.tex
+paper/target/*.aux
+paper/target/*.log
+paper/target/*.dvi
+paper/target/*.out
