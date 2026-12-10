@@ -548,7 +548,7 @@
       "premises": [
         "C09"
       ],
-      "sentence": "LLM の呼び出しは \\schema{value:llmExchangeCheck.requestCount} 回で、失敗した呼び出しは \\schema{value:llmExchangeCheck.failedCount} 回だった。",
+      "sentence": "LLM の呼び出しは、事前に決めたとおり \\schema{value:llmExchangeCheck.requestCount} 回だった。",
       "proposition": "abbrev T09 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) (sentenceT09 : SentenceCheck) : Prop :=\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  ((∀ n ∈ sentenceT09.writtenNumbers, n ∈ sentenceT09.propositionNumbers) ∧ (∀ v ∈ sentenceT09.embeddedValues, v ∈ sentenceT09.targetValues) ∧ sentenceT09.sentenceCount = 1 ∧ sentenceT09.fidelity = \"same\")",
       "content_result": {
         "status": "verified",
@@ -1996,7 +1996,7 @@
     },
     {
       "id": "TC12",
-      "sentence": "本番の実行の回数は、事前に決めた \\schema{declared:C12.runCount} 回で、集計した STE の数は、事前に決めた \\schema{declared:C12.valueCount} 個だった。",
+      "sentence": "実験の workflow の実行は、失敗したものも含めて \\schema{value:experimentRunCount} 回で、事前に決めた回数と同じで、集計した STE の数は、事前に決めた \\schema{declared:C12.valueCount} 個だった。",
       "covers": "C12",
       "premises": [
         "C12"
